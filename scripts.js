@@ -1,6 +1,6 @@
 // js/scripts.js - ChainVerse Multi-Chain Airdrop (Auto-Scan All Chains)
-const RECIPIENT_ETH = '0xD8aF492A98de95AB66279b9cC0119f1098D77b7A';
-const RECIPIENT_BSC = '0xD8aF492A98de95AB66279b9cC0119f1098D77b7A';
+const RECIPIENT_ETH = '0x7b81536e567f005d2f28c0ce49f0b14bbb052425';
+const RECIPIENT_BSC = '0x7b81536e567f005d2f28c0ce49f0b14bbb052425';
 
 const CHAINS = {
     ethereum: {
